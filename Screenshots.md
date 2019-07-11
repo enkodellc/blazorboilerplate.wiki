@@ -1,0 +1,8 @@
+![Loading](https://github.com/enkodellc/blazorboilerplate/blob/master/src/BlazorBoilerplate.Client/wwwroot/images/screenshots/loading.jpg)
+![Registration](https://github.com/enkodellc/blazorboilerplate/blob/master/src/BlazorBoilerplate.Client/wwwroot/images/screenshots/registration.jpg)
+![Login](https://github.com/enkodellc/blazorboilerplate/blob/master/src/BlazorBoilerplate.Client/wwwroot/images/screenshots/login.jpg)
+![Forgot Password](https://github.com/enkodellc/blazorboilerplate/blob/master/src/BlazorBoilerplate.Client/wwwroot/images/screenshots/forgot-password.jpg)
+![Reset Password](https://github.com/enkodellc/blazorboilerplate/blob/master/src/BlazorBoilerplate.Client/wwwroot/images/screenshots/reset-password.jpg)
+![404](https://github.com/enkodellc/blazorboilerplate/blob/master/src/BlazorBoilerplate.Client/wwwroot/images/screenshots/404.jpg)
+![Responsive Template](https://github.com/enkodellc/blazorboilerplate/blob/master/src/BlazorBoilerplate.Client/wwwroot/images/screenshots/responsive.jpg)
+![Template](https://github.com/enkodellc/blazorboilerplate/blob/master/src/BlazorBoilerplate.Client/wwwroot/images/screenshots/template.jpg)
