@@ -9,7 +9,7 @@ To create a migration: (https://nbarbettini.gitbooks.io/little-asp-net-core-book
 ### Misc Help
   `dotnet ef dbcontext list`
 
-  `dotnet ef migrations add InitialApplicationDbMigration --context ApplicationDbContext -o Migrations\ApplicationDb`  
+  `dotnet ef migrations add InitialApplicationDbMigration --context BlazorBoilerplate.Storage.ApplicationDbContext -o Migrations\ApplicationDb`  
 
   `dotnet ef migrations add InitialConfigurationDbMigration --context ConfigurationDbContext -o Migrations\ConfigurationDb`  
 
