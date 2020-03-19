@@ -7,10 +7,13 @@ To create a migration: (https://nbarbettini.gitbooks.io/little-asp-net-core-book
 4.  That should create a new Migration for your new table(s) / field(s).
 
 ### Misc Help
-  -`dotnet ef dbcontext list`
-  -`dotnet ef migrations add InitialApplicationDbMigration --context ApplicationDbContext -o Migrations\ApplicationDb`  
-  -`dotnet ef migrations add InitialConfigurationDbMigration --context DbContextOptionsBuilder -o Migrations\ConfigurationDb`  
-  -`dotnet ef migrations add PersistedGrantDbContext --context PersistedGrantDbContext -o Migrations\PersistedGrantDb`  
+  `dotnet ef dbcontext list`
+
+  `dotnet ef migrations add InitialApplicationDbMigration --context ApplicationDbContext -o Migrations\ApplicationDb`  
+
+  `dotnet ef migrations add InitialConfigurationDbMigration --context DbContextOptionsBuilder -o Migrations\ConfigurationDb`  
+
+  `dotnet ef migrations add PersistedGrantDbContext --context PersistedGrantDbContext -o Migrations\PersistedGrantDb`  
 
 
 ### Models (In Progress)
