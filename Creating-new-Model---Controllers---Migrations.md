@@ -11,7 +11,7 @@ To create a migration: (https://nbarbettini.gitbooks.io/little-asp-net-core-book
 
   `dotnet ef migrations add InitialApplicationDbMigration --context ApplicationDbContext -o Migrations\ApplicationDb`  
 
-  `dotnet ef migrations add InitialConfigurationDbMigration --context DbContextOptionsBuilder -o Migrations\ConfigurationDb`  
+  `dotnet ef migrations add InitialConfigurationDbMigration --context ConfigurationDbContext -o Migrations\ConfigurationDb`  
 
   `dotnet ef migrations add PersistedGrantDbContext --context PersistedGrantDbContext -o Migrations\PersistedGrantDb`  
 
