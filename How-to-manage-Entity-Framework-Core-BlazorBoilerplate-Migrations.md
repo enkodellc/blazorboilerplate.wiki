@@ -33,4 +33,4 @@ You can also update the database, without running the project with the following
 If you specify a previous migration, you can revert the db changes to that migration.
 
 ### Warning
-The migrations are not smart, when you have an existing db with populated table. If migrations add keys and/or unique indexes or something else violating referential integrity, you have to manually modify **[datetime]_[migration-name].cs** for example to add some SQL to fix the errors. E.g. **migrationBuilder.Sql("UPDATE AspNetUserLogins SET Id=NEWID() WHERE Id=''");** to add unique values to a new field before setting as a new primary key.
+The migrations are not smart, when you have an existing db with populated tables. If migrations add keys and/or unique indexes or something else violating referential integrity, you have to manually modify **[datetime]_[migration-name].cs** for example to add some SQL to fix the errors. E.g. **migrationBuilder.Sql("UPDATE AspNetUserLogins SET Id=NEWID() WHERE Id=''");** to add unique values to a new field before setting as a new primary key.
