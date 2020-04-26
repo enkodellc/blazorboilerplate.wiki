@@ -1,0 +1,1 @@
+The implementation of multitenancy is based on https://www.finbuckle.com/MultiTenant.
