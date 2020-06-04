@@ -53,3 +53,15 @@ Auditable shadow properties are nice, but what about reading in ToDo list page w
 [AuditableGenerator](https://github.com/enkodellc/blazorboilerplate/blob/development/src/Utils/BlazorBoilerplate.SourceGenerator/AuditableGenerator.cs) generates for every class implementing IAuditable the needed properties. Remember to make partial all classes implementing IAuditable.
 
 To access ApplicationController from client, you have to inject IApiclient ([ApiClient](https://github.com/enkodellc/blazorboilerplate/blob/development/src/Shared/BlazorBoilerplate.Shared/Services/ApiClient.cs)).
+#### Modularization
+Goal: web application starts and reads from database which modules to load for the current tenant.
+
+At the moment the modules are implemented in folder [Modules](https://github.com/enkodellc/blazorboilerplate/tree/development/src/Shared/Modules):
+
+[BlazorBoilerplate.Theme.Material](https://github.com/enkodellc/blazorboilerplate/tree/development/src/Shared/Modules/BlazorBoilerplate.Theme.Material) is the main theme with general purpose pages. It is based on [MatBlazor](https://www.matblazor.com/). All UI modules depends on main theme.
+
+[BlazorBoilerplate.Theme.Material.Admin](https://github.com/enkodellc/blazorboilerplate/tree/development/src/Shared/Modules/BlazorBoilerplate.Theme.Material.Admin) is the admin UI. If the current tenant is the master tenant, you can manage tenant CRUD actions.
+
+[BlazorBoilerplate.Theme.Material.Demo](https://github.com/enkodellc/blazorboilerplate/tree/development/src/Shared/Modules/BlazorBoilerplate.Theme.Material.Demo) contains the application UI, in this case BlazorBoilerplate Demo.
+
+[BlazorBoilerplate.GoogleAnalytics](https://github.com/enkodellc/blazorboilerplate/tree/development/src/Shared/Modules/BlazorBoilerplate.GoogleAnalytics) injects Google Analytics script with TrackingId read from appsettings.json.
