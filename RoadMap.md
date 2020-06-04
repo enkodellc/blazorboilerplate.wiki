@@ -19,9 +19,10 @@ With Breeze the API design takes less code and makes easy some complex update.
 In this project the [Breeze Controller](http://breeze.github.io/doc-net/webapi-controller-core.html) is [ApplicationController](https://github.com/enkodellc/blazorboilerplate/blob/development/src/Server/BlazorBoilerplate.Server/Controllers/ApplicationController.cs). The [EFPersistenceManager](http://breeze.github.io/doc-net/ef-efpersistencemanager-core.html) is [ApplicationPersistenceManager](https://github.com/enkodellc/blazorboilerplate/blob/development/src/Server/BlazorBoilerplate.Storage/ApplicationPersistenceManager.cs) and the [Breeze.Sharp Entities](http://breeze.github.io/doc-cs/entities-and-complexobjects.html) (i.e. the Dto) are in [BlazorBoilerplate.Shared.Dto.Db](https://github.com/enkodellc/blazorboilerplate/tree/development/src/Shared/BlazorBoilerplate.Shared/Dto/Db).
 
 The [breeze.sharp library](https://github.com/Breeze/breeze.sharp) is rarely updated, so to make BlazorBoilerplate working with Breeze I used my [fork](https://github.com/GioviQ/breeze.sharp). You can find the package in folder [nupkg](https://github.com/enkodellc/blazorboilerplate/tree/development/nupkg) and [nuget.config](https://github.com/enkodellc/blazorboilerplate/blob/development/src/nuget.config) tells Visual Studio to use this folder as a package source.
- 
 
+The [ApplicationController](https://github.com/enkodellc/blazorboilerplate/blob/development/src/Server/BlazorBoilerplate.Server/Controllers/ApplicationController.cs) has no Authorize attribute, because to keep policy management with Breeze, I implemented a simple custom policy management used in [ApplicationPersistenceManager](https://github.com/enkodellc/blazorboilerplate/blob/development/src/Server/BlazorBoilerplate.Storage/ApplicationPersistenceManager.cs).
 
+First of all you can mark the [EF entities](https://github.com/enkodellc/blazorboilerplate/tree/development/src/Shared/BlazorBoilerplate.Infrastructure/Storage/DataModels) with [Permissions attribute](https://github.com/enkodellc/blazorboilerplate/blob/development/src/Shared/BlazorBoilerplate.Infrastructure/AuthorizationDefinitions/PermissionsAttribute.cs) which takes [CRUD Actions flag enum](https://github.com/enkodellc/blazorboilerplate/blob/development/src/Shared/BlazorBoilerplate.Infrastructure/AuthorizationDefinitions/Actions.cs) as parameter.
 
 
 
