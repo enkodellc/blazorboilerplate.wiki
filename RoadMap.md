@@ -48,4 +48,7 @@ In BeforeSaveEntities method of [ApplicationPersistenceManager](https://github.c
 
 To check Actions.Read in ApplicationController you have to access EF DbSet with GetEntities method of ApplicationPersistenceManager.
 
+Auditable shadow properties are nice, but what about reading in ToDo list page who created a Todo and when? Shadow properties are not exposed, so to expose them without manually create them for every entity implementing IAuditable, I introduced [Source Generator](https://devblogs.microsoft.com/dotnet/introducing-c-source-generators/) with project [BlazorBoilerplate.SourceGenerator](https://github.com/enkodellc/blazorboilerplate/tree/development/src/Utils/BlazorBoilerplate.SourceGenerator).
+
+[AuditableGenerator](https://github.com/enkodellc/blazorboilerplate/blob/development/src/Utils/BlazorBoilerplate.SourceGenerator/AuditableGenerator.cs) generates for every class implementing IAuditable the needed properties. Remember to make partial all classes implementing IAuditable.
 
