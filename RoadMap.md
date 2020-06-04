@@ -20,7 +20,7 @@ In this project the [Breeze Controller](http://breeze.github.io/doc-net/webapi-c
 
 The [breeze.sharp library](https://github.com/Breeze/breeze.sharp) is rarely updated, so to make BlazorBoilerplate working with Breeze I used my [fork](https://github.com/GioviQ/breeze.sharp). You can find the package in folder [nupkg](https://github.com/enkodellc/blazorboilerplate/tree/development/nupkg) and [nuget.config](https://github.com/enkodellc/blazorboilerplate/blob/development/src/nuget.config) tells Visual Studio to use this folder as a package source.
 
-The [ApplicationController](https://github.com/enkodellc/blazorboilerplate/blob/development/src/Server/BlazorBoilerplate.Server/Controllers/ApplicationController.cs) has no Authorize attribute, because to keep policy management with Breeze, I implemented a simple custom policy management used in [ApplicationPersistenceManager](https://github.com/enkodellc/blazorboilerplate/blob/development/src/Server/BlazorBoilerplate.Storage/ApplicationPersistenceManager.cs).
+The [ApplicationController](https://github.com/enkodellc/blazorboilerplate/blob/development/src/Server/BlazorBoilerplate.Server/Controllers/ApplicationController.cs) has no Authorize attribute, because to keep policy management with Breeze, I implemented a simple custom policy management in [ApplicationPersistenceManager](https://github.com/enkodellc/blazorboilerplate/blob/development/src/Server/BlazorBoilerplate.Storage/ApplicationPersistenceManager.cs).
 
 First of all you can mark the [EF entities](https://github.com/enkodellc/blazorboilerplate/tree/development/src/Shared/BlazorBoilerplate.Infrastructure/Storage/DataModels) with [Permissions attribute](https://github.com/enkodellc/blazorboilerplate/blob/development/src/Shared/BlazorBoilerplate.Infrastructure/AuthorizationDefinitions/PermissionsAttribute.cs) which takes [CRUD Actions flag enum](https://github.com/enkodellc/blazorboilerplate/blob/development/src/Shared/BlazorBoilerplate.Infrastructure/AuthorizationDefinitions/Actions.cs) as parameter.
 Examples:
@@ -44,6 +44,6 @@ Examples:
      ...
     }
 
-
+In BeforeSaveEntities method of [ApplicationPersistenceManager](https://github.com/enkodellc/blazorboilerplate/blob/development/src/Server/BlazorBoilerplate.Storage/ApplicationPersistenceManager.cs) the actions of the entities to be saved are compared with the claims of permission type of the current user. If a policy is violated an EntityErrorsException is thrown.
 
 
