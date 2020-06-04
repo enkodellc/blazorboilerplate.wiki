@@ -52,3 +52,4 @@ Auditable shadow properties are nice, but what about reading in ToDo list page w
 
 [AuditableGenerator](https://github.com/enkodellc/blazorboilerplate/blob/development/src/Utils/BlazorBoilerplate.SourceGenerator/AuditableGenerator.cs) generates for every class implementing IAuditable the needed properties. Remember to make partial all classes implementing IAuditable.
 
+To access ApplicationController from client, you have to inject IApiclient ([ApiClient](https://github.com/enkodellc/blazorboilerplate/blob/development/src/Shared/BlazorBoilerplate.Shared/Services/ApiClient.cs)).
