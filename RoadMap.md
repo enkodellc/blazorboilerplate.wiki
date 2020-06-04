@@ -46,4 +46,6 @@ Examples:
 
 In BeforeSaveEntities method of [ApplicationPersistenceManager](https://github.com/enkodellc/blazorboilerplate/blob/development/src/Server/BlazorBoilerplate.Storage/ApplicationPersistenceManager.cs) the actions of the entities to be saved are compared with the claims of permission type of the current user. If a policy is violated an EntityErrorsException is thrown.
 
+To check Actions.Read in ApplicationController you have to access EF DbSet with GetEntities method of ApplicationPersistenceManager.
+
 
