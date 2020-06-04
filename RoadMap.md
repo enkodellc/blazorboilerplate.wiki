@@ -8,7 +8,7 @@ Blazor Boilerplate has a decent start but we have several features that could us
 * Create Wiki for Deployment both IIS and Azure | n/a
 * Simple CRUD for Customers -> Orders or or Blog | n/a
 * Unit, Integration and Automatized Tests | n/a
-* Simple Chat using SignlR - maybe this repo can be a resource: https://github.com/conficient/BlazorChatSample | n/a
+* Simple Chat using SignalR - maybe this repo can be a resource: https://github.com/conficient/BlazorChatSample | n/a
 
 
 
