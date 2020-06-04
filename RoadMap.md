@@ -23,6 +23,26 @@ The [breeze.sharp library](https://github.com/Breeze/breeze.sharp) is rarely upd
 The [ApplicationController](https://github.com/enkodellc/blazorboilerplate/blob/development/src/Server/BlazorBoilerplate.Server/Controllers/ApplicationController.cs) has no Authorize attribute, because to keep policy management with Breeze, I implemented a simple custom policy management used in [ApplicationPersistenceManager](https://github.com/enkodellc/blazorboilerplate/blob/development/src/Server/BlazorBoilerplate.Storage/ApplicationPersistenceManager.cs).
 
 First of all you can mark the [EF entities](https://github.com/enkodellc/blazorboilerplate/tree/development/src/Shared/BlazorBoilerplate.Infrastructure/Storage/DataModels) with [Permissions attribute](https://github.com/enkodellc/blazorboilerplate/blob/development/src/Shared/BlazorBoilerplate.Infrastructure/AuthorizationDefinitions/PermissionsAttribute.cs) which takes [CRUD Actions flag enum](https://github.com/enkodellc/blazorboilerplate/blob/development/src/Shared/BlazorBoilerplate.Infrastructure/AuthorizationDefinitions/Actions.cs) as parameter.
+Examples:
+
+
+    [Permissions(Actions.Delete)]
+    public partial class Todo
+    {
+     ...
+    }
+
+    [Permissions(Actions.Create | Actions.Update)]
+    public partial class Todo
+    {
+     ...
+    }
+
+    [Permissions(Actions.CRUD)]
+    public partial class Todo
+    {
+     ...
+    }
 
 
 
