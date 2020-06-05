@@ -65,3 +65,5 @@ At the moment the modules are implemented in folder [Modules](https://github.com
 [BlazorBoilerplate.Theme.Material.Demo](https://github.com/enkodellc/blazorboilerplate/tree/development/src/Shared/Modules/BlazorBoilerplate.Theme.Material.Demo) contains the application UI, in this case BlazorBoilerplate Demo.
 
 [BlazorBoilerplate.GoogleAnalytics](https://github.com/enkodellc/blazorboilerplate/tree/development/src/Shared/Modules/BlazorBoilerplate.GoogleAnalytics) injects Google Analytics script with TrackingId read from appsettings.json.
+
+Every module has to contain a class implementing [IModule](https://github.com/enkodellc/blazorboilerplate/blob/development/src/Shared/BlazorBoilerplate.Shared/Interfaces/IModule.cs) or deriving from [BaseModule](https://github.com/enkodellc/blazorboilerplate/blob/development/src/Shared/BlazorBoilerplate.Shared/Models/BaseModule.cs). If the module is also a theme a class has to implement [ITheme](https://github.com/enkodellc/blazorboilerplate/blob/development/src/Shared/BlazorBoilerplate.Shared/Interfaces/ITheme.cs).
