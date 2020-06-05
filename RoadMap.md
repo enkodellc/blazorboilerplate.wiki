@@ -71,3 +71,5 @@ Every module has to contain a class implementing [IModule](https://github.com/en
     <Target Name="PostBuild" AfterTargets="PostBuildEvent">
       <Exec Command="copy $(TargetPath) $(SolutionDir)Server\BlazorBoilerplate.Server\Modules\" />
     </Target>
+
+to copy dll in Modules folder. Sometimes Visual Studio does not compile automatically the project if you run Debug without compile solution. 
