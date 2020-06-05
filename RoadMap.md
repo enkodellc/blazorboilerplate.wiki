@@ -82,3 +82,5 @@ A module can add pages and inject [IDynamicComponent](https://github.com/enkodel
 
 #### Multitenancy
 Goal: add multitenancy based on hostname to make [blazor-server.quarella.net](https://blazor-server.quarella.net/) and [blazor-wasm.quarella.net](https://blazor-wasm.quarella.net/) two tenants.
+
+Work in progress: settings per tenant saved in db with admin UI.
