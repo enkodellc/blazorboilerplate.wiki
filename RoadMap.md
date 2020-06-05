@@ -73,3 +73,5 @@ Every module has to contain a class implementing [IModule](https://github.com/en
     </Target>
 
 to copy dll in Modules folder. Sometimes Visual Studio does not compile automatically the project if you run Debug without compile solution. 
+
+If the module has wwwroot folder this implementation does not take in consideration, so for now all modules have been statically referenced in solution. Future goal: package modules as nupkg and implement something to load them like in the Oqtane framework.
