@@ -75,3 +75,5 @@ Every module has to contain a class implementing [IModule](https://github.com/en
 to copy dll in Modules folder. Sometimes Visual Studio does not compile automatically the project if you run Debug without compile solution. 
 
 If the module has wwwroot folder this implementation does not take in consideration, so for now all modules have been statically referenced in solution. Future goal: package modules as nupkg and implement something to load them like in the Oqtane framework.
+
+A module can add [ITagHelperComponent](https://docs.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.razor.taghelpers.itaghelpercomponent) to inject something in [_Index.html](https://github.com/enkodellc/blazorboilerplate/blob/development/src/Server/BlazorBoilerplate.Server/Pages/_Index.cshtml) like e.g. [GoogleAnalyticsTagHelperComponent.cs](https://github.com/enkodellc/blazorboilerplate/blob/development/src/Shared/Modules/BlazorBoilerplate.GoogleAnalytics/GoogleAnalyticsTagHelperComponent.cs).
