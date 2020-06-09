@@ -25,3 +25,7 @@ Open \src\.vs\BlazorBoilerplate\config\\**applicationhost.config** and add these
 Run as administrator \src\Utils\Scripts\\**addTenantBindings.cmd** to enable access in Windows to the above bindings. It contains commands like
 
         netsh http add urlacl url=http://tenant1.local:53414/ user=everyone
+
+Open as administrator C:\Windows\System32\drivers\etc\\**hosts** and add the following line:
+
+        127.0.0.1           tenant1.local tenant2.local
