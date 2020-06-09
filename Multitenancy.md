@@ -29,3 +29,7 @@ Run as administrator \src\Utils\Scripts\\**addTenantBindings.cmd** to enable acc
 Open as administrator C:\Windows\System32\drivers\etc\\**hosts** and add the following line:
 
         127.0.0.1           tenant1.local tenant2.local
+
+Delete the previous database if any, because DatabaseInitializer inits TenantInfo for the two tenants.
+
+Run debug and in Admin UI you will find a MultiTenancy section with links to the two demo tenants.
