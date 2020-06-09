@@ -7,9 +7,9 @@ Currently in development branch is used the host strategy:
                 .WithEFCoreStore<TenantStoreDbContext>()
                 .WithFallbackStrategy(Settings.DefaultTenantId);
 
-## Setup Visual Studio for multiple bindinds
+## Setup Visual Studio and Windows for multiple bindinds
 
-Open \src\.vs\BlazorBoilerplate\config\applicationhost.config and add these bindings:
+Open \src\.vs\BlazorBoilerplate\config\\**applicationhost.config** and add these bindings:
 
         <site name="BlazorBoilerplate.Server" id="...">
         <application path="/" applicationPool="BlazorBoilerplate.Server AppPool">
@@ -21,3 +21,7 @@ Open \src\.vs\BlazorBoilerplate\config\applicationhost.config and add these bind
 	       <binding protocol="http" bindingInformation="*:53414:tenant2.local" />
         </bindings>
         </site>
+
+Run as administrator \src\Utils\Scripts\\**addTenantBindings.cmd** to enable access in Windows to the above bindings. It contains commands like
+
+        netsh http add urlacl url=http://tenant1.local:53414/ user=everyone
