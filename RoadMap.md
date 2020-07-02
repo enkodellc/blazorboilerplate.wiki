@@ -79,8 +79,3 @@ If the module has wwwroot folder this implementation does not take in considerat
 A module can add [ITagHelperComponent](https://docs.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.razor.taghelpers.itaghelpercomponent) to inject something in [_Index.html](https://github.com/enkodellc/blazorboilerplate/blob/development/src/Server/BlazorBoilerplate.Server/Pages/_Index.cshtml) like e.g. [GoogleAnalyticsTagHelperComponent.cs](https://github.com/enkodellc/blazorboilerplate/blob/development/src/Shared/Modules/BlazorBoilerplate.GoogleAnalytics/GoogleAnalyticsTagHelperComponent.cs).
 
 A module can add pages and inject [IDynamicComponent](https://github.com/enkodellc/blazorboilerplate/blob/development/src/Shared/BlazorBoilerplate.Shared/Interfaces/IDynamicComponent.cs) in NavMenu, Footer, DrawerFooter and TopRightBarSection of main theme module like [BlazorBoilerplate.Theme.Material.Demo](https://github.com/enkodellc/blazorboilerplate/tree/development/src/Shared/Modules/BlazorBoilerplate.Theme.Material.Demo).
-
-#### Multitenancy
-Added multitenancy based on hostname to make [blazor-server.quarella.net](https://blazor-server.quarella.net/) and [blazor-wasm.quarella.net](https://blazor-wasm.quarella.net/) two tenants. Dual Mode CSB SSB is no more needed. You can configure tenant Blazor hosting model in https://blazor-wasm.quarella.net/admin/settings.
-
-Read: [Multitenancy](https://github.com/enkodellc/blazorboilerplate/wiki/Multitenancy).
