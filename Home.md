@@ -1,1 +1,1 @@
-Welcome to the blazorboilerplate wiki!
+[Development branch documentation](https://blazor-boilerplate.readthedocs.io/)
