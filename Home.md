@@ -1,1 +1,1 @@
-[Development branch documentation](https://blazor-boilerplate.readthedocs.io/)
+[Documentation on readthedocs](https://blazor-boilerplate.readthedocs.io/)
