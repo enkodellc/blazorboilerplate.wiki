@@ -5,5 +5,72 @@ This is an idiots guide to adding Entity Framework Models to your project.
 4. Build Solution
 5. Execute `dotnet ef --startup-project ../BlazorBoilerplate.Server/ migrations add MIGRATION_NAME -c ApplicationDbContext --verbose --no-build --configuration Debug -o "Migrations/ApplicationDb`  - Replace MIGRATION_NAME 
 Step 6 -> Review BlazorBoilerplate.Storage Migrations/ApplicationDb for the new migration
+6. Run the project. The database changes should now be applied.
 
 More details are found in Utils/Scripts/ef-migrations.cmd
+
+
+Here is an Example of a Contacts Table
+
+```
+using BlazorBoilerplate.Infrastructure.Storage.Permissions;
+using BlazorBoilerplate.Infrastructure.Storage.DataInterfaces;
+using System.ComponentModel.DataAnnotations;
+
+#nullable enable
+namespace BlazorBoilerplate.Infrastructure.Storage.DataModels
+{
+    [Permissions(Actions.CRUD)]
+    public partial class Contact : IAuditable, ISoftDelete
+    {
+        [Key]
+        public string? Id { get; set; }
+
+        [Required(ErrorMessage = "FieldRequired")]
+        [MaxLength(128)]
+        public string? LocationId { get; set; }
+
+        [MaxLength(128)]
+        public string? FirstName { get; set; }
+
+        [MaxLength(128)]
+        public string? LastName { get; set; }
+
+        [MaxLength(128)]
+        public string? Email { get; set; }
+
+        [MaxLength(28)]
+        public string? Phone { get; set; }
+
+        [MaxLength(128)]
+        public string? Address1 { get; set; }
+
+        [MaxLength(128)]
+        public string? City { get; set; }
+
+        [MaxLength(128)]
+        public string? Country { get; set; }
+
+        [MaxLength(128)]
+        public string? State { get; set; }
+
+        [MaxLength(128)]
+        public string? PostalCode { get; set; }
+
+        [MaxLength(128)]
+        public string? Website { get; set; }
+
+        [MaxLength(128)]
+        public string? Timezone { get; set; }
+
+        [MaxLength(2048)]
+        public string? Tags { get; set; }
+
+        [MaxLength(2048)]
+        public string? CustomFields { get; set; }
+
+        public bool DND { get; set; }
+    }
+}
+
+```
