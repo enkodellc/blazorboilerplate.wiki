@@ -6,4 +6,4 @@ This is an idiots guide to adding Entity Framework Models to your project.
 5. Execute `dotnet ef --startup-project ../BlazorBoilerplate.Server/ migrations add MIGRATION_NAME -c ApplicationDbContext --verbose --no-build --configuration Debug -o "Migrations/ApplicationDb`  - Replace MIGRATION_NAME 
 Step 6 -> Review BlazorBoilerplate.Storage Migrations/ApplicationDb for the new migration
 
-More details are found in Utils/Scrips/ef-migrations.cmd
+More details are found in Utils/Scripts/ef-migrations.cmd
