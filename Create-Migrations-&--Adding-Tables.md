@@ -1,5 +1,5 @@
 This is an idiots guide to adding Entity Framework Models to your project.
-1. Create your Model in the Project / Folder - BlazorBoilerplate.Infrastructure.Storage DataModels
+1. Create your Model in the Project / Folder - BlazorBoilerplate.Infrastructure.Storage DataModels - See example below
 2. Powershell -> `cd Server\BlazorBoilerplate.Storage`
 3. Update BlazorBoilerplate.Storage ApplicationDbContext to have the DbSet for the new Tables if added
 4. Build Solution
@@ -9,6 +9,8 @@ This is an idiots guide to adding Entity Framework Models to your project.
 
 More details are found in Utils/Scripts/ef-migrations.cmd
 
+
+***
 
 Here is an Example of a Contacts Table
 
