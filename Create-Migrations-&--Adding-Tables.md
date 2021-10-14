@@ -9,6 +9,8 @@ This is an idiots guide to adding Entity Framework Models to your project.
 
 More details are found in Utils/Scripts/ef-migrations.cmd
 
+To create default values for your Model, Create a Partial Class in BlazorBoilerplate.Share.Db.Dto with the default Constructor / default values.  Review the UserProfile.cs class as an example.
+
 
 ***
 
