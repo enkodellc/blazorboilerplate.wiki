@@ -26,7 +26,7 @@ namespace BlazorBoilerplate.Infrastructure.Storage.DataModels
     public partial class Contact : IAuditable, ISoftDelete
     {
         [Key]
-        public string? Id { get; set; }
+        public long Id { get; set; }
 
         [Required(ErrorMessage = "FieldRequired")]
         [MaxLength(128)]
