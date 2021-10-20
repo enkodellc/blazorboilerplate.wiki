@@ -3,11 +3,10 @@ This is an idiots guide to adding Entity Framework Models to your project.
 2. Update ApplicationDbContext in Server/BlazorBoilerplate.Storage -  `public DbSet<NEWMODEL> NEWMODELS { get; set; }`
 3. Add any foreign keys to the 'OnModelCreating(ModelBuilder modelBuilder)' function.  [Read EF Documentation](https://www.entityframeworktutorial.net/code-first/foreignkey-dataannotations-attribute-in-code-first.aspx)
 4. Powershell -> `cd Server/BlazorBoilerplate.Storage`
-5. Update BlazorBoilerplate.Storage ApplicationDbContext to have the DbSet for the new Tables if added
-6. Build Solution
-7. Execute `dotnet ef --startup-project ../BlazorBoilerplate.Server/ migrations add MIGRATION_NAME -c ApplicationDbContext --verbose --no-build --configuration Debug -o "Migrations/ApplicationDb`  - Replace MIGRATION_NAME 
-8. Review BlazorBoilerplate.Storage Migrations/ApplicationDb for the new migration
-9. Run the project. The database changes should now be applied.
+5. Build Solution
+6. Execute `dotnet ef --startup-project ../BlazorBoilerplate.Server/ migrations add MIGRATION_NAME -c ApplicationDbContext --verbose --no-build --configuration Debug -o "Migrations/ApplicationDb`  - Replace MIGRATION_NAME 
+7. Review BlazorBoilerplate.Storage Migrations/ApplicationDb for the new migration
+8. Run the project. The database changes should now be applied.
 
 More details are found in Utils/Scripts/ef-migrations.cmd
 
