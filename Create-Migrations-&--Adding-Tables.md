@@ -1,7 +1,7 @@
 This is an idiots guide to adding Entity Framework Models to your project.
 1. Create your Model in the Project / Folder - BlazorBoilerplate.Infrastructure.Storage DataModels - See example below
 2. Update ApplicationDbContext in Server/BlazorBoilerplate.Storage -  'public DbSet<NEWMODEL> NEWMODELS { get; set; }'
-3. Add any foreign keys to the 'OnModelCreating(ModelBuilder modelBuilder)' function
+3. Add any foreign keys to the 'OnModelCreating(ModelBuilder modelBuilder)' function [EF Documentation](https://www.entityframeworktutorial.net/code-first/foreignkey-dataannotations-attribute-in-code-first.aspx)
 4. Powershell -> `cd Server/BlazorBoilerplate.Storage`
 5. Update BlazorBoilerplate.Storage ApplicationDbContext to have the DbSet for the new Tables if added
 6. Build Solution
